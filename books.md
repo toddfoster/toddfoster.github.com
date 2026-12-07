@@ -7,6 +7,9 @@ layout: default
 
 Books I've read recently:
 
+## December 2026
+* Vernor Vinge, _Rainbows End: A Novel With One Foot in the Future_ (Tom Doherty Associates: 2006)
+
 ## November 2026
 * Martin Thornton, _Pastoral Theology: A Reorientation_ (SPCK: 1958)
 * Esther De Waal, _Living with Contradiction: Reflections on the Rule of St. Benedict_ (Harper & Row: 1989)
